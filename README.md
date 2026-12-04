@@ -59,5 +59,8 @@ Full list (20 entries) in the report.
 
 ## Author
 
-Saleem Fatima — MSc, Atmospheric Physics and Environment, USTC.
+Fatima Saleem — Chemical Engineer, University of Engineering and Technology, New Campus, Lahore.
 Code released under the MIT licence; data belongs to its original providers and is not redistributed.
+
+
+
