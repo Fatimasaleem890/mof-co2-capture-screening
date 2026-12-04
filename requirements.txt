@@ -1,0 +1,8 @@
+# Core — versions from the environment this was run in (Python 3.13, Spyder via Anaconda)
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+xgboost>=2.0
+matplotlib>=3.8
+shap>=0.44      # only needed for notebook 02 (falls back to impurity importance if absent)
+scipy>=1.11
